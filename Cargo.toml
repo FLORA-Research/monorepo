@@ -45,7 +45,7 @@ defmt-rtt = "1"
 embassy-executor = { version = "0.10", default-features = false, features = ["platform-cortex-m", "executor-thread", "defmt"] }
 embassy-rp = { version = "0.10", default-features = false, features = ["defmt", "rp2040", "time-driver", "critical-section-impl"] }
 embassy-time = { version = "0.5.1", features = ["defmt", "defmt-timestamp-uptime"] }
-embassy-usb = { version = "0.6", features = ["defmt"] }
+embassy-usb = { version = "0.7", features = ["defmt"] }
 heapless = "0.9"
 # Ed25519 command verification. no_std so the aggregator verifies app
 # signatures on the same crate host tests use.
